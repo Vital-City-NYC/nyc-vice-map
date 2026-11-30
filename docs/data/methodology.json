@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-24T14:03:58+00:00",
+  "generated_at": "2026-11-30T21:52:00+00:00",
   "counts": {
     "liquor": 1489,
-    "beer": 6735,
+    "beer": 6744,
     "cannabis": 415,
-    "cannabis_open": 311,
+    "cannabis_open": 309,
     "tobacco": 3797,
-    "total": 12436
+    "total": 12445
   },
-  "mapped_features": 12399,
+  "mapped_features": 12408,
   "geocoding": {
     "needed": 466,
     "placed": 421,
-    "stacked": 304,
-    "replaced": 254
+    "stacked": 300,
+    "replaced": 252
   },
   "unmapped": [
     {
@@ -205,32 +205,32 @@
   "excluded_outside_city": [
     {
       "category": "beer",
-      "name": "Bolla Operating Corp.",
+      "name": "Bolla Operating L.I. Corp",
       "address": "579 HEMPSTEAD TPKE, WEST HEMPSTEAD, NY, 11552"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating Corp.",
+      "name": "Bolla Operating L.I. Corp",
       "address": "4030 MERRICK RD, SEAFORD, NY, 11783"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating Corp.",
+      "name": "Bolla Operating L.I. Corp",
       "address": "2084 JERICHO TPKE, COMMACK, NY, 11725"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating Corp.",
+      "name": "Bolla Operating L.I. Corp",
       "address": "1589 MERRICK RD W, MERRICK, NY, 11566"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating Corp.",
+      "name": "Bolla Operating L.I. Corp",
       "address": "1214 GRAND AVE, BALDWIN, NY, 11510"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating Corp.",
+      "name": "Bolla Operating L.I. Corp",
       "address": "3285 HEMPSTEAD TPKE, LEVITTOWN, NY, 11756"
     },
     {
