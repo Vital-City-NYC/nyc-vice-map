@@ -952,6 +952,14 @@
 "lon": -73.843617,
 "postalcode": "11417"
 },
+"137-20 CROSSBAY BLVD, OZONE PARK, NY 11417": {
+"borough": "Queens",
+"housenumber": "137-20",
+"label": "137-20 CROSSBAY BOULEVARD, Ozone Park, NY, USA",
+"lat": 40.671658,
+"lon": -73.843617,
+"postalcode": "11417"
+},
 "1370 RALPH AVE, BROOKLYN, NY 11236": {
 "borough": "Brooklyn",
 "housenumber": "1370",
@@ -3265,6 +3273,22 @@
 "lon": -74.111419,
 "postalcode": "10306"
 },
+"34-11 BROADWAY, ASTORIA, NY 11106": {
+"borough": "Queens",
+"housenumber": "34-11",
+"label": "34-11 BROADWAY, Astoria, NY, USA",
+"lat": 40.760858,
+"lon": -73.922399,
+"postalcode": "11106"
+},
+"34-12 BROADWAY, ASTORIA, NY 11106": {
+"borough": "Queens",
+"housenumber": "34-12",
+"label": "34-12 B'WAY, Astoria, NY, USA",
+"lat": 40.760476,
+"lon": -73.922712,
+"postalcode": "11106"
+},
 "34-21 GREENPOINT AVE, LONG ISLAND CITY, NY 11101": {
 "borough": "Queens",
 "housenumber": "34-21",
@@ -3457,6 +3481,14 @@
 "lon": -73.938535,
 "postalcode": "11101"
 },
+"37-67 82ND ST, JACKSON HEIGHTS, NY 11372": {
+"borough": "Queens",
+"housenumber": "37-67",
+"label": "37-67 82 STREET, Jackson Heights, NY, USA",
+"lat": 40.747911,
+"lon": -73.883758,
+"postalcode": "11372"
+},
 "3714 34TH ST, LONG ISLAND CITY, NY 11101": {
 "borough": "Queens",
 "housenumber": "3714",
@@ -3608,6 +3640,22 @@
 "lat": 40.749373,
 "lon": -73.863218,
 "postalcode": "11368"
+},
+"40-24 COLLEGE POINT BLVD, B217, FLUSHING, NY 11354": {
+"borough": "Queens",
+"housenumber": "40-24",
+"label": "40-24 COLLEGE POINT BOULEVARD, Flushing, NY, USA",
+"lat": 40.757056,
+"lon": -73.836346,
+"postalcode": "11354"
+},
+"40-24 COLLEGE POINT BLVD, FLUSHING, NY 11354": {
+"borough": "Queens",
+"housenumber": "40-24",
+"label": "40-24 COLLEGE POINT BOULEVARD, Flushing, NY, USA",
+"lat": 40.757056,
+"lon": -73.836346,
+"postalcode": "11354"
 },
 "40-28 MURRAY STREET, FLUSHING, NY 11354": {
 "borough": "Queens",
@@ -4945,6 +4993,14 @@
 "lon": -73.891725,
 "postalcode": "11378"
 },
+"714 W 181ST ST, NEW YORK, NY 10033": {
+"borough": "Manhattan",
+"housenumber": "714",
+"label": "714 WEST 181 STREET, New York, NY, USA",
+"lat": 40.850085,
+"lon": -73.936601,
+"postalcode": "10033"
+},
 "716 AMSTERDAM AVE, NEW YORK, NY 10025": {
 "borough": "Manhattan",
 "housenumber": "716",
@@ -5890,6 +5946,22 @@
 "lat": 40.612784,
 "lon": -74.131177,
 "postalcode": "10314"
+},
+"96 08 31ST AVENUE, EAST ELMHURST, NY 11369": {
+"borough": "Queens",
+"housenumber": "101-08",
+"label": "101-08 31 AVENUE, East Elmhurst, NY, USA",
+"lat": 40.760964,
+"lon": -73.867773,
+"postalcode": "11369"
+},
+"96-08 31ST AVE, EAST ELMHURST, NY 11369": {
+"borough": "Queens",
+"housenumber": "96-08",
+"label": "96-08 31 AVENUE, East Elmhurst, NY, USA",
+"lat": 40.760435,
+"lon": -73.87249,
+"postalcode": "11369"
 },
 "9605 LIBERTY AVE, OZONE PARK, NY 11417": {
 "borough": "Queens",

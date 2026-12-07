@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T21:52:00+00:00",
+  "generated_at": "2026-12-07T22:22:49+00:00",
   "counts": {
-    "liquor": 1489,
-    "beer": 6744,
-    "cannabis": 415,
-    "cannabis_open": 309,
+    "liquor": 1488,
+    "beer": 6716,
+    "cannabis": 414,
+    "cannabis_open": 310,
     "tobacco": 3797,
-    "total": 12445
+    "total": 12415
   },
-  "mapped_features": 12408,
+  "mapped_features": 12379,
   "geocoding": {
-    "needed": 466,
-    "placed": 421,
-    "stacked": 300,
-    "replaced": 252
+    "needed": 463,
+    "placed": 419,
+    "stacked": 171,
+    "replaced": 150
   },
   "unmapped": [
     {
@@ -30,11 +30,6 @@
       "category": "beer",
       "name": "Junction Grocery & Vapes Inc",
       "address": "9501 57TH AVE, ELMHURST, NY, 11373"
-    },
-    {
-      "category": "beer",
-      "name": "Troncoso Brothers Corp",
-      "address": "16 86 GEORGE ST, RIDGEWOOD, NY, 11385"
     },
     {
       "category": "beer",
@@ -205,32 +200,32 @@
   "excluded_outside_city": [
     {
       "category": "beer",
-      "name": "Bolla Operating L.I. Corp",
+      "name": "Bolla Operating L.I. Corp.",
       "address": "579 HEMPSTEAD TPKE, WEST HEMPSTEAD, NY, 11552"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating L.I. Corp",
+      "name": "Bolla Operating L.I. Corp.",
       "address": "4030 MERRICK RD, SEAFORD, NY, 11783"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating L.I. Corp",
+      "name": "Bolla Operating L.I. Corp.",
       "address": "2084 JERICHO TPKE, COMMACK, NY, 11725"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating L.I. Corp",
+      "name": "Bolla Operating L.I. Corp.",
       "address": "1589 MERRICK RD W, MERRICK, NY, 11566"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating L.I. Corp",
+      "name": "Bolla Operating L.I. Corp.",
       "address": "1214 GRAND AVE, BALDWIN, NY, 11510"
     },
     {
       "category": "beer",
-      "name": "Bolla Operating L.I. Corp",
+      "name": "Bolla Operating L.I. Corp.",
       "address": "3285 HEMPSTEAD TPKE, LEVITTOWN, NY, 11756"
     },
     {
