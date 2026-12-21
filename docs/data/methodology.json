@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-15T05:58:34+00:00",
+  "generated_at": "2026-12-21T18:30:29+00:00",
   "counts": {
     "liquor": 1486,
-    "beer": 6733,
-    "cannabis": 414,
-    "cannabis_open": 310,
+    "beer": 6744,
+    "cannabis": 419,
+    "cannabis_open": 315,
     "tobacco": 3797,
-    "total": 12430
+    "total": 12446
   },
-  "mapped_features": 12394,
+  "mapped_features": 12410,
   "geocoding": {
-    "needed": 463,
-    "placed": 419,
-    "stacked": 169,
-    "replaced": 149
+    "needed": 468,
+    "placed": 424,
+    "stacked": 168,
+    "replaced": 148
   },
   "unmapped": [
     {
@@ -63,13 +63,13 @@
     },
     {
       "category": "cannabis",
-      "name": "Celestial Herbs",
-      "address": "3430 Boston rd, Bronx, NY, 10467"
+      "name": "R & R Remedies",
+      "address": "287 Harrison Pl, Brooklyn, NY, 11237"
     },
     {
       "category": "cannabis",
-      "name": "Queens Delight LLC",
-      "address": "233-20 Northern Blvd, Little Neck, NY, 11362"
+      "name": "Celestial Herbs",
+      "address": "3430 Boston rd, Bronx, NY, 10467"
     },
     {
       "category": "cannabis",

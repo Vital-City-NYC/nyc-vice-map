@@ -688,6 +688,14 @@
 "lon": -74.002587,
 "postalcode": "11231"
 },
+"1207 BAY ST., STATEN ISLAND, NY 10305": {
+"borough": "Staten Island",
+"housenumber": "1207",
+"label": "1207 BAY STREET, Staten Island, NY, USA",
+"lat": 40.613922,
+"lon": -74.065765,
+"postalcode": "10305"
+},
 "122 E 25TH ST, NEW YORK, NY 10010": {
 "borough": "Manhattan",
 "housenumber": "122",
@@ -839,6 +847,14 @@
 "lat": 40.716082,
 "lon": -73.962771,
 "postalcode": "11249"
+},
+"13237 14TH AVE, COLLEGE POINT, NY 11356": {
+"borough": "Queens",
+"housenumber": "13237",
+"label": "13237 14 AVENUE, College Point, NY, USA",
+"lat": 40.786471,
+"lon": -73.83485,
+"postalcode": "11356"
 },
 "133 WYCKOFF AVE, BROOKLYN, NY 11237": {
 "borough": "Brooklyn",
@@ -1873,6 +1889,14 @@
 "lon": -73.97583,
 "postalcode": "11217"
 },
+"205 CHURCH AVE, BROOKLYN, NY 11218": {
+"borough": "Brooklyn",
+"housenumber": "205",
+"label": "205 CHURCH AVENUE, Brooklyn, NY, USA",
+"lat": 40.643614,
+"lon": -73.978102,
+"postalcode": "11218"
+},
 "205-20 JAMAICA AVENUE, HOLLIS, NY 11423": {
 "borough": "Queens",
 "housenumber": "205-20",
@@ -2857,6 +2881,14 @@
 "lon": -73.941057,
 "postalcode": "11101"
 },
+"287 HARRISON PL, BROOKLYN, NY 11237": {
+"borough": "Brooklyn",
+"housenumber": "40",
+"label": "40 HARRISON PLACE, Brooklyn, NY, USA",
+"lat": 40.70629,
+"lon": -73.93159,
+"postalcode": "11237"
+},
 "288 CLAY AVE, BRONX, NY 10457": {
 "borough": "Bronx",
 "housenumber": "1663",
@@ -3024,6 +3056,14 @@
 "lat": 40.68081,
 "lon": -73.882436,
 "postalcode": "11208"
+},
+"306 GOLD ST, BROOKLYN, NY 11201": {
+"borough": "Brooklyn",
+"housenumber": "306",
+"label": "306 GOLD STREET, Brooklyn, NY, USA",
+"lat": 40.695062,
+"lon": -73.983608,
+"postalcode": "11201"
 },
 "31 WASHINGTON ST APT 1, BROOKLYN, NY 11201": {
 "borough": "Brooklyn",
@@ -3953,6 +3993,14 @@
 "lon": -74.008317,
 "postalcode": "11220"
 },
+"4625 GREENPOINT AVE, SUNNYSIDE, NY 11104": {
+"borough": "Queens",
+"housenumber": "4625",
+"label": "4625 GREENPOINT AVENUE, Sunnyside, NY, USA",
+"lat": 40.742681,
+"lon": -73.918131,
+"postalcode": "11104"
+},
 "465 FOREST AVE, STATEN ISLAND, NY 10301": {
 "borough": "Staten Island",
 "housenumber": "465",
@@ -4488,6 +4536,14 @@
 "lat": 40.7003,
 "lon": -73.897822,
 "postalcode": "11385"
+},
+"605 FOREST AVE, STATEN ISLAND, NY 10310": {
+"borough": "Staten Island",
+"housenumber": "605",
+"label": "605 FOREST AVENUE, Staten Island, NY, USA",
+"lat": 40.630199,
+"lon": -74.109508,
+"postalcode": "10310"
 },
 "61 29/35 SPRINGFIELD BLVD, OAKLAND GARDENS, NY 11364": {
 "borough": "Queens",
@@ -5106,6 +5162,14 @@
 "postalcode": "11372"
 },
 "75 9TH AVE (CHELSEA MARKET), NEW YORK, NY 10011": null,
+"75 9TH AVE, NEW YORK, NY 10011": {
+"borough": "Manhattan",
+"housenumber": "75",
+"label": "75 9 AVENUE, New York, NY, USA",
+"lat": 40.742563,
+"lon": -74.006051,
+"postalcode": "10011"
+},
 "75 9TH AVENUE, NEW YORK, NY 10011": {
 "borough": "Manhattan",
 "housenumber": "75",
