@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T18:30:29+00:00",
+  "generated_at": "2026-12-28T19:39:38+00:00",
   "counts": {
     "liquor": 1486,
-    "beer": 6744,
+    "beer": 6750,
     "cannabis": 419,
-    "cannabis_open": 315,
-    "tobacco": 3797,
-    "total": 12446
+    "cannabis_open": 316,
+    "tobacco": 3789,
+    "total": 12444
   },
-  "mapped_features": 12410,
+  "mapped_features": 12408,
   "geocoding": {
     "needed": 468,
     "placed": 424,
@@ -153,11 +153,6 @@
     },
     {
       "category": "tobacco",
-      "name": "MOHAMMED NEWSSTAND",
-      "address": "RIVER AVENUE &, BRONX, NY, 10451"
-    },
-    {
-      "category": "tobacco",
       "name": "DOLIN, ROBERT B",
       "address": "WALL STREET & BROAD STREET, NY, NY, 10005"
     },
@@ -178,11 +173,6 @@
     },
     {
       "category": "tobacco",
-      "name": "7 ELEVEN STORE #39681A",
-      "address": "JFK BUILDING 125, JAMAICA, NY, 11430"
-    },
-    {
-      "category": "tobacco",
       "name": "BALVANT PATEL NEWSSTAND",
       "address": "SEC WHITEHALL STREET, NEW YORK, NY, 10004"
     },
@@ -195,6 +185,16 @@
       "category": "tobacco",
       "name": "JBN FOOD CORP",
       "address": "5725 SHORE FRONT PKWY, ARVERNE, NY, 11692"
+    },
+    {
+      "category": "tobacco",
+      "name": "MOHAMMED NEWSSTAND",
+      "address": "RIVER AVENUE &, BRONX, NY, 10451"
+    },
+    {
+      "category": "tobacco",
+      "name": "7 ELEVEN STORE #39681A",
+      "address": "JFK BUILDING 125, JAMAICA, NY, 11430"
     }
   ],
   "excluded_outside_city": [
